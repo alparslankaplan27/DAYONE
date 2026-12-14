@@ -40,41 +40,32 @@
       </div>
     </section>
 
-    <section class="section-block" aria-labelledby="todayHeading">
-      <div class="section-heading">
-        <h2 id="todayHeading">Today</h2>
-        <button id="addTask" class="text-button" type="button">+ Add task</button>
-      </div>
+    <
+<section class="section-block" aria-labelledby="todayHeading">
+  <div class="section-heading">
+    <h2 id="todayHeading">Today's commitments</h2>
+    <button id="addTask" class="text-button" type="button">+ Add task</button>
+  </div>
 
-      <div id="taskList" class="task-list">
-        <article class="task-item completed" data-task>
-          <button class="check-button" type="button" aria-label="Mark Morning walk incomplete" aria-pressed="true">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>
-          </button>
-          <div class="task-copy"><h3>Morning walk</h3><p>7:30 AM</p></div>
-        </article>
-        <article class="task-item completed" data-task>
-          <button class="check-button" type="button" aria-label="Mark Plan the day incomplete" aria-pressed="true">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>
-          </button>
-          <div class="task-copy"><h3>Plan the day</h3><p>Before 9:00 AM</p></div>
-        </article>
-        <article class="task-item completed" data-task>
-          <button class="check-button" type="button" aria-label="Mark Read 20 pages incomplete" aria-pressed="true">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>
-          </button>
-          <div class="task-copy"><h3>Read 20 pages</h3><p>30 min</p></div>
-        </article>
-        <article class="task-item" data-task>
-          <button class="check-button" type="button" aria-label="Mark Deep work incomplete" aria-pressed="false"></button>
-          <div class="task-copy"><h3>Deep work</h3><p>10:00 AM - 12:00 PM</p></div>
-        </article>
-        <article class="task-item" data-task>
-          <button class="check-button" type="button" aria-label="Mark Prepare dinner incomplete" aria-pressed="false"></button>
-          <div class="task-copy"><h3>Prepare dinner</h3><p>6:30 PM</p></div>
-        </article>
+  <div id="taskList" class="task-list">
+    <article class="task-item" data-task>
+      <button class="check-button" type="button" aria-label="Complete MIND task"></button>
+      <div class="task-copy">
+        <h3>MIND</h3>
+        <p>15 min · Learn something new</p>
       </div>
-    </section>
+    </article>
+
+    <article class="task-item" data-task>
+      <button class="check-button" type="button" aria-label="Complete BODY task"></button>
+      <div class="task-copy">
+        <h3>BODY</h3>
+        <p>15 min · Move your body</p>
+      </div>
+    </article>
+  </div>
+</section>
+
 
     <nav class="bottom-nav" aria-label="Primary navigation">
       <button class="nav-item active" type="button" aria-label="Today">
