@@ -66,6 +66,153 @@
 </section>
 
 
+<section id="mindLearning" class="mind-learning">
+  <div class="section-heading">
+    <h2>MIND · Language</h2>
+  </div>
+  <p class="mind-intro">Learn a little every day. 15 minutes is enough to begin.</p>
+
+  <div class="mind-levels">
+    <details class="mind-level">
+      <summary>Beginner <span>Başlangıç · 30 days</span></summary>
+      <p>Temel kelimeler, günlük konuşmalar ve basit gramer.</p>
+      <ol class="mind-days" data-level="beginner"></ol>
+    </details>
+
+    <details class="mind-level">
+      <summary>Intermediate <span>Orta · 30 days</span></summary>
+      <p>Kelime gelişimi, okuma ve günlük iletişim.</p>
+      <ol class="mind-days" data-level="intermediate"></ol>
+    </details>
+
+    <details class="mind-level">
+      <summary>Advanced <span>İleri · 30 days</span></summary>
+      <p>Akademik İngilizce, ileri gramer ve analiz.</p>
+      <ol class="mind-days" data-level="advanced"></ol>
+    </details>
+
+    <details class="mind-level">
+      <summary>YDS Preparation <span>YDS · 30 days</span></summary>
+      <p>Kelime, gramer, paragraf ve soru çözümü.</p>
+      <ol class="mind-days" data-level="yds"></ol>
+    </details>
+  </div>
+
+  <div class="netflix-learning">
+    <h3>Learn with Netflix</h3>
+    <p>Watch, listen and learn. Choose English subtitles, collect 5 new words and practice pronunciation.</p>
+    <p>Daily activity · 15 minutes</p>
+  </div>
+</section>
+
+<style>
+.mind-learning {
+  margin-top: 28px;
+  padding-bottom: 24px;
+}
+.mind-intro {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.mind-levels {
+  display: grid;
+  gap: 10px;
+}
+.mind-level {
+  padding: 15px;
+  border-radius: 16px;
+  background: var(--card);
+}
+.mind-level summary {
+  font-weight: 750;
+  cursor: pointer;
+}
+.mind-level summary span {
+  display: block;
+  margin-top: 5px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 500;
+}
+.mind-level p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.mind-days {
+  padding-left: 24px;
+  font-size: 13px;
+  line-height: 2;
+}
+.netflix-learning {
+  margin-top: 16px;
+  padding: 18px;
+  border-radius: 18px;
+  background: #e8ede4;
+}
+.netflix-learning h3 {
+  margin-top: 0;
+}
+.netflix-learning p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+</style>
+
+<script>
+const mindTopics = [
+"Greetings and introductions",
+"Everyday vocabulary",
+"Pronouns and basic sentences",
+"Present simple",
+"Numbers, dates and time",
+"Daily routines",
+"Question forms",
+"Common verbs",
+"Articles and nouns",
+"Describing people",
+"Present continuous",
+"Places and directions",
+"Prepositions",
+"Food and shopping",
+"Past simple",
+"Reading practice",
+"Adjectives and adverbs",
+"Future forms",
+"Listening practice",
+"Comparative structures",
+"Modal verbs",
+"Sentence building",
+"Vocabulary review",
+"Reading comprehension",
+"Grammar practice",
+"Writing practice",
+"Listening and speaking",
+"Mixed exercises",
+"Mini vocabulary test",
+"Final review and quiz"
+];
+
+const levelTasks = {
+beginner: "Learn 5 basic words and make simple sentences.",
+intermediate: "Study 5 new expressions and write example sentences.",
+advanced: "Analyze advanced vocabulary and academic usage.",
+yds: "Study academic vocabulary and solve YDS-style questions."
+};
+
+document.querySelectorAll(".mind-days").forEach(list => {
+  const level = list.dataset.level;
+  mindTopics.forEach((topic, index) => {
+    const item = document.createElement("li");
+    item.textContent =
+      `Day ${index + 1}: ${topic} · 15 min — ${levelTasks[level]}`;
+    list.appendChild(item);
+  });
+});
+</script>
+
     <nav class="bottom-nav" aria-label="Primary navigation">
       <button class="nav-item active" type="button" aria-label="Today">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
