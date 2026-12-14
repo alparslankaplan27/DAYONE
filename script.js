@@ -10,9 +10,7 @@ const dateFormatter = new Intl.DateTimeFormat(undefined, {
   day: 'numeric'
 });
 
-dateElement.textContent = dateFormatter.format(now).toUpper
-  ? dateFormatter.format(now).toUpperCase()
-  : dateFormatter.format(now);
+dateElement.textContent = dateFormatter.format(now).toUpperCase();
 
 const hour = now.getHours();
 greetingElement.textContent = hour < 12
